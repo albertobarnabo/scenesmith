@@ -9,7 +9,9 @@ renders to an MP4 or it doesn't, so one render gate (`data/verify.py`) guards
 the whole pipeline — synthetic training data, harvested wild data, and eval
 generations all pass through the same `manim -ql`-or-reject check.
 
-Feeds the [Algoscope](../albertobarnabo.com) teaching blog's Manim videos.
+Feeds the Algoscope teaching blog's Manim videos.
+
+**Adapter on the Hub**: [albertobarnabo/scenesmith-qwen3-4b](https://huggingface.co/albertobarnabo/scenesmith-qwen3-4b)
 
 ## Pipeline
 

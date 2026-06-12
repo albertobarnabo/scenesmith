@@ -8,3 +8,8 @@ data/out/candidates.jsonl
 adapters/
 eval/runs/
 training/train.log
+upload/adapter/adapters.safetensors
+upload/adapter/adapter_config.json
+upload/adapter/loss.csv
+upload/adapter/loss.svg
+upload/adapter/system.txt
