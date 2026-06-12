@@ -1,0 +1,38 @@
+# LoRA fine-tune: Qwen3-4B-Instruct-2507 (4-bit) -> Scenesmith Manim generator
+# Sized for a 16GB Apple Silicon machine (same recipe that worked for Fiduciary).
+
+model: mlx-community/Qwen3-4B-Instruct-2507-4bit
+train: true
+data: data/out
+fine_tune_type: lora
+
+# Single-turn data, so mask_prompt's only-final-turn behavior is harmless here.
+# The NaN gotcha still applies: max_seq_length MUST exceed the longest example
+# (data/build_splits.py prints the max; re-check whenever the dataset changes).
+mask_prompt: true
+
+num_layers: 16
+batch_size: 1
+grad_accumulation_steps: 4
+iters: 650              # ~3 epochs: 851 train examples / effective batch 4 = 213 steps/epoch
+max_seq_length: 2048    # longest tokenized example is 1789 (build_splits.py, 2026-06-12)
+grad_checkpoint: true
+
+learning_rate: 5.0e-5
+optimizer: adamw
+lr_schedule:
+  name: cosine_decay
+  warmup: 40
+  arguments: [5.0e-5, 650, 5.0e-6]
+
+lora_parameters:
+  rank: 16
+  scale: 20.0
+  dropout: 0.05
+
+steps_per_report: 20
+steps_per_eval: 100
+val_batches: 25
+save_every: 100
+adapter_path: adapters
+seed: 7

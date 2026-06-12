@@ -1,0 +1,8 @@
+[project]
+name = "scenesmith"
+version = "0.1.0"
+description = "A fine-tuned Manim CE animation generator: natural-language concept -> runnable, house-style Manim scene. Qwen3-4B + LoRA, all local on Apple Silicon, with render-in-the-loop data verification."
+requires-python = ">=3.10"
+dependencies = [
+    "mlx-lm>=0.24.0",
+]

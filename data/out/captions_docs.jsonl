@@ -1,0 +1,110 @@
+{"id": "docs-0002", "description": "Animate two dots crossing the screen in opposite directions, slowing to 10% speed in the middle of the motion and speeding back up."}
+{"id": "docs-0003", "description": "Show a dot drifting right via a dt updater while the scene's playback speed dips temporarily using ChangeSpeed."}
+{"id": "docs-0004", "description": "Animate a dot sliding right with an updater, then gradually freeze all motion to a stop using a speed modifier."}
+{"id": "docs-0006", "description": "Reveal a group of three shapes (dot, square, triangle) one at a time using ShowIncreasingSubsets."}
+{"id": "docs-0007", "description": "Simulate typing the word 'Inserting' letter by letter with a blinking rectangular cursor."}
+{"id": "docs-0008", "description": "Show the word 'Deleting' being erased letter by letter with a blinking cursor, like backspacing text."}
+{"id": "docs-0009", "description": "Animate the anagram transformation from 'the morse code' to 'here come dots', letting matching letters fly to their new positions."}
+{"id": "docs-0012", "description": "Warp a square with a custom homotopy: a gentle sine ripple builds up, then the wave travels across it."}
+{"id": "docs-0014", "description": "Demonstrate how lag_ratio changes group animations: five groups of dots shift down, each with a different lag_ratio from 0 to 2, labeled on screen."}
+{"id": "docs-0015", "description": "Show changing animation defaults: set Rotate's default run time and rate function and Indicate's default color, then rotate and indicate a blue square."}
+{"id": "docs-0016", "description": "While a surrounding rectangle slowly draws, pop three lines of text into existence one after another using Add inside a Succession."}
+{"id": "docs-0017", "description": "Fill a 5x5 grid of circles by adding them one at a time in quick succession with a short run_time per Add."}
+{"id": "docs-0020", "description": "Compare ClockwiseTransform and plain Transform: two dots morph into squares side by side, one forced clockwise."}
+{"id": "docs-0022", "description": "Use generate_target and MoveToTarget to move a circle up and right while shrinking it and filling it green."}
+{"id": "docs-0023", "description": "Warp a square by applying the complex exponential function to every point with ApplyPointwiseFunction."}
+{"id": "docs-0024", "description": "Save a square's state, mess it up (recolor, move, grow, rotate), then smoothly restore it to the original."}
+{"id": "docs-0025", "description": "Apply a 2x2 shear matrix to both a 'Hello World!' text and a number plane simultaneously."}
+{"id": "docs-0026", "description": "Compare FadeTransform options: three rectangles fade into circles using stretch, width-matching, and height-matching."}
+{"id": "docs-0027", "description": "Show the difference between FadeTransform and FadeTransformPieces on two identical pairs of shape groups."}
+{"id": "docs-0028", "description": "Surround a circle with a dramatic red flash of 30 lines radiating outward."}
+{"id": "docs-0029", "description": "Four colored dots at the corners of a square chase each other's positions one at a time using Succession."}
+{"id": "docs-0030", "description": "Three dots race to the right with LaggedStart at lag_ratio 0.25; a dashed red line marks the 25% point."}
+{"id": "docs-0031", "description": "Wrap the text 'So shiny!' in an animated boundary that cycles through red, green, and blue."}
+{"id": "docs-0032", "description": "Roll a circle across the screen and trace the path of a point on its rim, drawing a cycloid."}
+{"id": "docs-0033", "description": "Move a dot along two arcs leaving a fading trail behind it using a dissipating traced path."}
+{"id": "docs-0034", "description": "Tour the Rotating animation: spin an arrow about its start point, then a circle-line-arrow group about a point, and around the UP and RIGHT axes."}
+{"id": "docs-0035", "description": "In 3D, rotate a cube with an arrow on top about the Z, Y, and X axes in turn, viewed from a tilted camera."}
+{"id": "docs-0036", "description": "Rotate one small square a full turn around the origin and another around its own center, both with linear pacing."}
+{"id": "docs-0037", "description": "Demonstrate the Grow animations: a square grows from a point, a circle from its center, a triangle from its bottom edge, an arrow grows along itself, and a star spins in from nothing."}
+{"id": "docs-0039", "description": "Activate a zoomed inset camera over a green dot, then move the dot left while the inset follows."}
+{"id": "docs-0040", "description": "Set up a zoomed camera with a custom zoom factor and display size, then scale and pan the zoomed frame."}
+{"id": "docs-0042", "description": "Zoom the camera in tight around a 'Hello World' text by shrinking the frame width, then restore the original view."}
+{"id": "docs-0043", "description": "Pan the camera from a red square on the left to a green triangle on the right."}
+{"id": "docs-0044", "description": "Move and zoom the camera onto a square, then onto a triangle, then pull back out to a wide 14-unit shot."}
+{"id": "docs-0045", "description": "On a sine curve drawn on axes, zoom the camera onto the start point, glide it to the end point, then restore the full view."}
+{"id": "docs-0054", "description": "Display a sin/cos arrow vector field, then animate it transforming into a half-scale version of the same field."}
+{"id": "docs-0055", "description": "Drop a circle and a dot into an arrow vector field and let the field's nudge updaters carry them along the flow."}
+{"id": "docs-0056", "description": "Show an arrow vector field, then morph it into the same field with arrows scaled to a third of their length."}
+{"id": "docs-0058", "description": "Create yellow streamlines for the vector field (x*UR + y*LEFT) - pos, flowing into view with short lines."}
+{"id": "docs-0059", "description": "Animate continuously flowing streamlines for a sin/cos vector field."}
+{"id": "docs-0060", "description": "Run blue animated streamlines for a second, then gracefully end the flow animation."}
+{"id": "docs-0072", "description": "Build a graph from a random networkx Erdos-Renyi graph with a spring layout, fan its vertices onto an arc, then uncreate it."}
+{"id": "docs-0073", "description": "Create a 5-node path graph laid out in a line, then animate it rearranging into a circular layout."}
+{"id": "docs-0078", "description": "Show a small bipartite graph with vertices 0 and 1 in one partition and 2 and 3 in the other, using the partite layout."}
+{"id": "docs-0080", "description": "Draw a tree graph: a root with five chains of child, grandchild, and great-grandchild nodes, using the tree layout."}
+{"id": "docs-0081", "description": "Create a directed graph with 4 vertices and animate the vertices to new positions with the edges following."}
+{"id": "docs-0084", "description": "Play the Manim banner animation: create it, expand it, then unwrite it."}
+{"id": "docs-0085", "description": "Show the light-theme Manim banner on a cream background: create, expand, and unwrite it."}
+{"id": "docs-0086", "description": "Expand three Manim banners simultaneously to the right, from the center, and to the left."}
+{"id": "docs-0103", "description": "Create a 2x2 table with row labels R1/R2, column labels C1/C2, and outer lines, using the table's create animation."}
+{"id": "docs-0107", "description": "Walk a square through .animate steps: shift right, double in size, rotate 90 degrees, then uncreate it."}
+{"id": "docs-0108", "description": "Chain .animate calls so a square shifts, scales, and rotates in one combined animation."}
+{"id": "docs-0109", "description": "Use .animate with per-animation arguments: rotate a square over 2 seconds while a circle bounces right and back with there_and_back."}
+{"id": "docs-0110", "description": "Pin a 'Hello World!' label above a square with .always so the label follows as the square slides to the other edge."}
+{"id": "docs-0114", "description": "Make a square spin continuously at 90 degrees per second using a dt updater."}
+{"id": "docs-0117", "description": "Morph a circle through the complex exponential map, animating the phase with a value tracker and an updater."}
+{"id": "docs-0119", "description": "Draw the angle arc between two lines 80 degrees apart and mark the arc's midpoint with a red dot."}
+{"id": "docs-0122", "description": "Write a row of 40 dots normally, and below it the same row with inverted submobject order, to compare Write direction."}
+{"id": "docs-0124", "description": "Write a row of dots in order, and a shuffled copy beneath it, showing how submobject order changes the Write animation."}
+{"id": "docs-0126", "description": "Instantly turn a red circle into a blue square using become, with no animation."}
+{"id": "docs-0127", "description": "Animate a red circle's points morphing onto a blue square's outline with match_points, keeping its own fill style."}
+{"id": "docs-0128", "description": "Define a custom circle-with-content mobject whose clear_content method has an animated override, then create one with text inside and animate clearing it."}
+{"id": "docs-0129", "description": "Drive a huge dot's x-position with a ValueTracker that increments itself over time via its own updater."}
+{"id": "docs-0130", "description": "Move a dot around the complex plane by animating a ComplexValueTracker through additions, multiplications, and divisions."}
+{"id": "docs-0132", "description": "On a number plane, draw a brace between the origin and the point (1, 2)."}
+{"id": "docs-0136", "description": "Shrink two thick-stroked circles to a quarter of their size, one keeping its stroke width and one scaling it, to compare scale_stroke."}
+{"id": "docs-0139", "description": "Slowly create two pentagons side by side, one drawn in its natural direction and one with reversed point direction."}
+{"id": "docs-0141", "description": "Demonstrate VGroup arithmetic: add and remove circles from groups with += and -=, animating the groups separately and combined."}
+{"id": "docs-0148", "description": "On a complex plane, apply the complex exponential map to a red point-cloud disc."}
+{"id": "docs-0172", "description": "Draw a red 3D parametric spring (helix) on 3D axes viewed from a tilted camera angle."}
+{"id": "docs-0203", "description": "Place a line between dots in a grid and re-point its endpoints from pair to pair with put_start_and_end_on."}
+{"id": "docs-0219", "description": "Give a green-stroked circle and a pink triangle translucent white background rectangles, then rotate each rectangle."}
+{"id": "docs-0225", "description": "Build a hexagram from two overlapping triangles as a Polygram and move a dot along its full outline."}
+{"id": "docs-0229", "description": "Show a pentagram outline, slowly draw a red five-pointed star over it, then fade the star away."}
+{"id": "docs-0235", "description": "Cut four small polygon holes out of a big blue square using Cutout and write the result on screen."}
+{"id": "docs-0249", "description": "Create four arc-polygons over the same three points with different radius, angle, and per-arc configs, arranged in a row."}
+{"id": "docs-0250", "description": "Build a purple Reuleaux triangle from three arcs with ArcPolygonFromArcs and fade it in."}
+{"id": "docs-0251", "description": "Make a Reuleaux-style arc polygon where each arc keeps its own stroke and fill styling, and fade it in."}
+{"id": "docs-0286", "description": "Slide a dot along a sine curve with its yellow tangent line following, driven by a value tracker."}
+{"id": "docs-0287", "description": "Keep a square drifting right continuously with always_shift while a triangle fills in."}
+{"id": "docs-0288", "description": "Spin a triangle continuously about the origin with always_rotate while a square slides from the left edge to the right."}
+{"id": "docs-0289", "description": "Write a 'Welcome to' text as a background updater while the Manim banner expands beneath it."}
+{"id": "docs-0292", "description": "Demonstrate boolean operations on two overlapping ellipses: intersection, union, exclusion, and difference, each shrunk, parked on the right, and labeled."}
+{"id": "docs-0293", "description": "Grow a circle from its center, transform a dot, send it traveling along the circle, then rotate it about a nearby point."}
+{"id": "docs-0294", "description": "Move a blue square left, recolor it orange, shrink it, and rotate it slightly, one animation at a time."}
+{"id": "docs-0295", "description": "Connect two dots with a red line that stays attached via updaters while value trackers drag the dots apart."}
+{"id": "docs-0296", "description": "Shift a group of four dots so that its red member lands exactly on a yellow target dot."}
+{"id": "docs-0297", "description": "Rotate a yellow line about the origin with a dt updater, then swap the updater for one that rotates it back."}
+{"id": "docs-0298", "description": "Trace a dot's path as a growing polyline while it rotates about a point and then shifts up and left."}
+{"id": "docs-0299", "description": "Under the hyperbola y = 25/x on axes, animate a constant-area rectangle whose corner slides along the curve."}
+{"id": "docs-0300", "description": "Zoom the camera onto a dot and have the camera follow it along a sine curve, then restore the wide view."}
+{"id": "docs-0301", "description": "In a 3D scene with tilted axes, pin a text label to the screen corner so it ignores the camera angle."}
+{"id": "docs-0303", "description": "Slowly orbit the camera around 3D axes and a circle, stop the rotation, then move back to the original angle."}
+{"id": "docs-0304", "description": "Apply the 3D illusion camera rotation to a circle on 3D axes for a short spin."}
+{"id": "docs-0315", "description": "Replace an orange square with a blue circle, attach a dot that always sits below the circle, shift the circle right, then fade everything out."}
+{"id": "docs-0317", "description": "Create a flipped, rotated square and morph it into a pink circle, then fade out."}
+{"id": "docs-0318", "description": "Place a circle, square, and triangle at left, top, and right positions and hold the frame."}
+{"id": "docs-0319", "description": "Demonstrate move_to, next_to, and align_to by positioning a circle, square, and triangle relative to each other."}
+{"id": "docs-0320", "description": "Style three shapes: a thick green-stroked circle, a solid yellow square, and a half-transparent pink triangle."}
+{"id": "docs-0321", "description": "Show how insertion order controls stacking: add a styled triangle, square, and circle so the circle ends up on top."}
+{"id": "docs-0322", "description": "Fade a square in, rotate it 45 degrees, then fade it out."}
+{"id": "docs-0323", "description": "Animate a red square turning white, then shifting up while rotating a third of a turn."}
+{"id": "docs-0326", "description": "On a white background, transform a red square into a slightly rotated red rectangle."}
+{"id": "docs-0327", "description": "On a white background, transform two squares into circles, after rolling one square's points, to show how point order changes the morph."}
+{"id": "docs-0328", "description": "Draw a pink half-transparent circle with Create."}
+{"id": "docs-0329", "description": "Animate a rotated square morphing into a pink circle and fading away."}
+{"id": "docs-0330", "description": "Create a pink circle and a blue square side by side at the same time."}
+{"id": "docs-0331", "description": "Create a square, rotate it, transform it into a circle, then fill it pink."}
+{"id": "docs-0332", "description": "Contrast .animate.rotate with the Rotate animation: two squares turn half a circle, one interpolating between poses and one actually rotating."}
+{"id": "docs-0333", "description": "Transform a circle into a square and then into a triangle, reusing the same mobject."}
